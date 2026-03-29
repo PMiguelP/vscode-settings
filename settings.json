@@ -101,7 +101,10 @@
 		"javascriptreact",
 		"graphql"
 	],
-	"editor.semanticHighlighting.enabled": false,
+	"editor.semanticHighlighting.enabled": true,
+	"gopls": {
+		"ui.semanticTokens": true
+	},
 	"workbench.productIconTheme": "fluent-icons",
 	"editor.fontFamily": "JetBrainsMono Nerd Font",
 	"gitlens.codeLens.authors.enabled": false,
@@ -364,5 +367,30 @@
 	"window.commandCenter": false,
 	"workbench.layoutControl.enabled": false,
 	"workbench.preferredDarkColorTheme": "Gruvbox Dark Medium",
-	"workbench.iconTheme": "symbols"
+	"workbench.iconTheme": "icons",
+	"terminal.integrated.shellIntegration.decorationsEnabled": "never",
+	"terminal.integrated.shellIntegration.enabled": false,
+	"terminal.integrated.suggest.enabled": false,
+	"terminal.integrated.stickyScroll.enabled": false,
+	"terminal.integrated.shellIntegration.quickFixEnabled": false,
+	//remover isto se vir que tenho algo dfe mal 
+	"liveSassCompile.settings.formats": [
+		{
+			"format": "compressed",
+			"extensionName": ".css",
+			"savePath": "/dist",
+			"savePathReplacementPairs": null
+		}
+	],
+	"json.schemaDownload.trustedDomains": {
+		"https://schemastore.azurewebsites.net/": true,
+		"https://raw.githubusercontent.com/": true,
+		"https://www.schemastore.org/": true,
+		"https://json.schemastore.org/": true,
+		"https://json-schema.org/": true,
+		"https://biomejs.dev": true
+	},
+	"go.toolsManagement.autoUpdate": true,
+	"material-icon-theme.showWelcomeMessage": false,
+	"chat.viewSessions.orientation": "stacked"
 }
