@@ -102,9 +102,6 @@
 		"graphql"
 	],
 	"editor.semanticHighlighting.enabled": true,
-	"gopls": {
-		"ui.semanticTokens": true
-	},
 	"workbench.productIconTheme": "fluent-icons",
 	"editor.fontFamily": "JetBrainsMono Nerd Font",
 	"gitlens.codeLens.authors.enabled": false,
@@ -124,6 +121,53 @@
 	"symbols.hidesExplorerArrows": false,
 	"editor.formatOnSave": true,
 	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.wordBasedSuggestions": "off",
+	"editor.suggest.showWords": false,
+	"redhat.telemetry.enabled": true,
+	"window.commandCenter": false,
+	"workbench.layoutControl.enabled": false,
+	"workbench.preferredDarkColorTheme": "Gruvbox Dark Medium",
+	"workbench.iconTheme": "icons",
+	"terminal.integrated.shellIntegration.decorationsEnabled": "never",
+	"terminal.integrated.shellIntegration.enabled": false,
+	"terminal.integrated.suggest.enabled": false,
+	"terminal.integrated.stickyScroll.enabled": false,
+	"terminal.integrated.shellIntegration.quickFixEnabled": false,
+	"liveSassCompile.settings.formats": [
+		{
+			"format": "compressed",
+			"extensionName": ".css",
+			"savePath": "/dist",
+			"savePathReplacementPairs": null
+		}
+	],
+	"json.schemaDownload.trustedDomains": {
+		"https://schemastore.azurewebsites.net/": true,
+		"https://raw.githubusercontent.com/": true,
+		"https://www.schemastore.org/": true,
+		"https://json.schemastore.org/": true,
+		"https://json-schema.org/": true,
+		"https://biomejs.dev": true
+	},
+	"material-icon-theme.showWelcomeMessage": false,
+	"chat.viewSessions.orientation": "stacked",
+	"/* --- CONFIGURAÇÕES ESPECÍFICAS DE LINGUAGEM --- */": "",
+	"[go]": {
+		"editor.insertSpaces": false,
+		"editor.formatOnSave": true,
+		"editor.defaultFormatter": "golang.go",
+		"editor.codeActionsOnSave": {
+			"source.organizeImports": "explicit"
+		}
+	},
+	"go.toolsManagement.autoUpdate": true,
+	"go.lintTool": "golangci-lint",
+	"gopls": {
+		"ui.semanticTokens": true,
+		"ui.completion.usePlaceholders": true,
+		"formatting.gofumpt": true,
+		"ui.diagnostic.staticcheck": true
+	},
 	"[javascript]": {
 		"editor.defaultFormatter": "biomejs.biome",
 		"editor.codeActionsOnSave": {
@@ -168,6 +212,7 @@
 	"[jsonc]": {
 		"editor.defaultFormatter": "vscode.json-language-features"
 	},
+	"/* --- UI E OUTROS --- */": "",
 	"php-cs-fixer.executablePath": "${extensionPath}/php-cs-fixer.phar",
 	"php-cs-fixer.onsave": true,
 	"php-cs-fixer.formatHtml": true,
@@ -361,36 +406,5 @@
 			"statusBarItem.remoteHoverForeground": "#000000"
 		}
 	},
-	"editor.wordBasedSuggestions": "off",
-	"editor.suggest.showWords": false,
-	"redhat.telemetry.enabled": true,
-	"window.commandCenter": false,
-	"workbench.layoutControl.enabled": false,
-	"workbench.preferredDarkColorTheme": "Gruvbox Dark Medium",
-	"workbench.iconTheme": "icons",
-	"terminal.integrated.shellIntegration.decorationsEnabled": "never",
-	"terminal.integrated.shellIntegration.enabled": false,
-	"terminal.integrated.suggest.enabled": false,
-	"terminal.integrated.stickyScroll.enabled": false,
-	"terminal.integrated.shellIntegration.quickFixEnabled": false,
-	//remover isto se vir que tenho algo dfe mal 
-	"liveSassCompile.settings.formats": [
-		{
-			"format": "compressed",
-			"extensionName": ".css",
-			"savePath": "/dist",
-			"savePathReplacementPairs": null
-		}
-	],
-	"json.schemaDownload.trustedDomains": {
-		"https://schemastore.azurewebsites.net/": true,
-		"https://raw.githubusercontent.com/": true,
-		"https://www.schemastore.org/": true,
-		"https://json.schemastore.org/": true,
-		"https://json-schema.org/": true,
-		"https://biomejs.dev": true
-	},
-	"go.toolsManagement.autoUpdate": true,
-	"material-icon-theme.showWelcomeMessage": false,
-	"chat.viewSessions.orientation": "stacked"
+	"workbench.preferredDarkColorTheme": "Gruvbox Dark Medium"
 }
